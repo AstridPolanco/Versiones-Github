@@ -1,0 +1,44 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f8ff;
+  text-align: center;
+  padding: 20px;
+}
+
+h1, h2, h3 {
+  color: #2c3e50;
+}
+
+.imagen-container {
+  position: relative;
+  display: inline-block;
+  margin-bottom: 40px;
+}
+
+.imagen-juego {
+  width: 300px;
+  border-radius: 10px;
+}
+
+.drop-area {
+  width: 100px;
+  height: 30px;
+  border: 2px dashed #999;
+  position: absolute;
+  background-color: #ffffffcc;
+  text-align: center;
+  line-height: 30px;
+  font-weight: bold;
+  border-radius: 6px;
+}
+
+.palabra {
+  display: inline-block;
+  margin: 10px;
+  padding: 10px 15px;
+  background-color: #4caf50;
+  color: white;
+  border-radius: 8px;
+  cursor: grab;
+  font-weight: bold;
+}
